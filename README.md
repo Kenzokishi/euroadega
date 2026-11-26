@@ -2,7 +2,7 @@
 
 Site de uma adega de Porto Velho: o cliente monta o pedido no carrinho e fecha pelo WhatsApp. O dono controla estoque, vendas, promoções e finanças num painel dentro do próprio site.
 
-**[Abrir a demo](https://kenzokishi.github.io/euroadega/)** — só a vitrine. O telefone da loja foi trocado por um número fictício.
+**[Abrir a demo](https://kenzokishi.github.io/euroadega/)** · para testar o painel, clique em **Painel** no canto da tela ou abra o endereço com `#admin`.
 
 <img src="docs/desktop.jpg" alt="Primeira dobra da loja com a garrafa em destaque e a chamada Sua bebida tá aqui" width="100%">
 
@@ -17,6 +17,6 @@ Site de uma adega de Porto Velho: o cliente monta o pedido no carrinho e fecha p
 
 ## Como foi feito
 
-Página única, com HTML, CSS e JavaScript, e as imagens embutidas no próprio arquivo. O painel do dono salva os dados no armazenamento do Claude, onde a loja roda. Por isso, nesta demo do GitHub, só a vitrine funciona.
+Página única, com HTML, CSS e JavaScript, e as imagens embutidas no próprio arquivo. Na demo, o painel salva produtos, vendas e configurações no próprio navegador (`localStorage`), e o botão **Publicar** atualiza a vitrine com o que está no painel.
 
-> Projeto real de cliente. Esta versão não tem o telefone da loja nem os dados do painel.
+> Projeto real de cliente. Nesta versão, o telefone, a chave Pix e os produtos são fictícios.
